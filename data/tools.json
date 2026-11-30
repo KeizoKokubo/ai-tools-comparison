@@ -1,6 +1,6 @@
 {
   "title": "AIツール比較データ（公開版）",
-  "checked_date": "2026-11-23",
+  "checked_date": "2026-11-30",
   "note": "料金・モデル等は各社公式ページ等の公開情報に基づく（出典は各ツールに記載）。scores は調査に基づく編集部評価（1〜5）であり公式スペックではない。",
   "axes": [
     {
@@ -135,7 +135,8 @@
         "ファイル作成とコード実行",
         "Web検索",
         "Research",
-        "音声"
+        "音声",
+        "文書・スライド作成（Claude Design／Slides／Docs）"
       ],
       "strengths": [
         "長文・コードの強さ",
@@ -160,7 +161,7 @@
         "https://claude.ai/pricing",
         "https://claude.com/ja/pricing"
       ],
-      "checked_date": "2026-11-09",
+      "checked_date": "2026-11-30",
       "scores": {
         "reasoning": 5,
         "writing": 5,
@@ -313,7 +314,7 @@
       "also_in": [],
       "character": "映画部の部長",
       "summary": "制作ワークフロー全体をカバーする映像制作者向けAI動画スイート",
-      "main_models": "Gen-4.5（旗艦）、Gen-4 / Gen-4 Turbo、Aleph（編集）、Act-Two（演技転送）",
+      "main_models": "Gen-4.5（旗艦）、Gen-4 / Gen-4 Turbo、Aleph 2.0（編集）、Act-Two（演技転送）",
       "capabilities": [
         "テキスト／画像→動画",
         "画像生成（Gen-4 Image）",
@@ -341,7 +342,7 @@
       "sources": [
         "https://docs.dev.runwayml.com/guides/pricing/"
       ],
-      "checked_date": "2026-11-05",
+      "checked_date": "2026-11-30",
       "scores": {
         "reasoning": 2,
         "writing": 1,
@@ -369,7 +370,7 @@
       "main_models": "Kling 4.0（2026-10-15 正式公開、現行旗艦。30秒生成・ネイティブ音声・Omni 参照対応）／Kling 3.0 系も併用可。4.0 Flash は年額 Ultra+ で早期アクセス",
       "capabilities": [
         "テキスト／画像→動画",
-        "画像生成（Kling Image／Kolors 系）",
+        "画像生成（Kling Image 4.0／Kolors 系）",
         "モーションコントロール",
         "ネイティブ音声",
         "4K 対応",
@@ -396,7 +397,7 @@
         "https://kling.ai/app/membership/membership-plan",
         "https://kling.ai/dev/pricing"
       ],
-      "checked_date": "2026-11-09",
+      "checked_date": "2026-11-30",
       "scores": {
         "reasoning": 2,
         "writing": 1,
@@ -642,7 +643,7 @@
         "権利条件が 2026 年に複数回変更され追従が難しい",
         "MP3ダウンロードに上限あり（Basic 0／Pro 20／Premier 60 per month、公式）"
       ],
-      "pricing": "Free $0（50クレジット/日、商用不可・MP3ダウンロード 0/月）/ Pro $10/月（年払い $8）2,500クレジット・MP3ダウンロード 20/月 / Premier $30/月（年払い $24）10,000クレジット・MP3ダウンロード 60/月＋Studio",
+      "pricing": "Free $0（50クレジット/日、商用不可・MP3ダウンロード 0/月）/ Pro $10/月（年払い $8）2,500クレジット・MP3ダウンロード 20/月 / Premier $30/月（年払い $24）10,000クレジット・MP3ダウンロード 60/月＋Studio / Platinum $120/月（年払い $100/月）15,000ソングクレジット・MP3ダウンロード 120/月・ビジュアルクレジット 20,000/月（Premier の内容をすべて含む。2026-11-18 前後に追加とされる二次情報）",
       "platforms": [
         "Web",
         "iOS",
@@ -653,7 +654,7 @@
         "https://suno.com/pricing",
         "https://www.theaitools.tech/2026/10/is-suno-free-for-commercial-use.html"
       ],
-      "checked_date": "2026-11-16",
+      "checked_date": "2026-11-30",
       "scores": {
         "reasoning": 2,
         "writing": 2,
@@ -1113,7 +1114,7 @@
         "https://kiro.dev/faq/",
         "https://kiro.dev/docs/models/"
       ],
-      "checked_date": "2026-11-23",
+      "checked_date": "2026-11-30",
       "scores": {
         "reasoning": 3,
         "writing": 2,
@@ -1439,7 +1440,6 @@
       "weaknesses": [
         "最大30秒と短く長い環境音はループ前提",
         "API ドキュメント側の単価表記と料金ページの換算が一致しない場合がある",
-        "SFX v3 は限定提供で使えない場合がある",
         "制御はテキストのみ"
       ],
       "pricing": "効果音単体プランはなく ElevenLabs 全体のサブスクの月間クレジットを共有（公式）: Free $0（10,000クレジット）/ Starter $6（30,000）/ Creator $22（121,000）/ Pro $99（600,000）/ Scale $299（1,800,000）/ Business $990（6,000,000）。効果音は公式料金ページ FAQ で 200クレジット/生成と明記（比較表の月間生成回数とも整合）。API は $0.12/分とされるが、ドキュメント側の単価表記と換算が一致しない点に注意",
@@ -1453,7 +1453,7 @@
         "https://www.stork.ai/blog/elevenlabs-sound-effects-2026",
         "https://getcartsignal.com/tools/elevenlabs"
       ],
-      "checked_date": "2026-11-23",
+      "checked_date": "2026-11-30",
       "scores": {
         "reasoning": 3,
         "writing": 1,
@@ -1648,11 +1648,12 @@
       ],
       "character": "アニメ部の作画監督",
       "summary": "Spellbrush と Midjourney が共同開発するアニメ特化の画像生成サービス。niji の絵を最初の1フレームにしてアニメーション化する動画生成も備え、アニメの世界観のまま「絵が動く」体験に振り切っている",
-      "main_models": "画像は Niji 7（2026-01-09 公開、アニメ・東洋イラスト向けチューニング）。動画側のモデル名は未確認（niji 公式は公表していない。アカウント・サブスク・GPU時間・Web の Create 画面が Midjourney と完全共有で仕様も V1 Video Model と一致するため、実態は Midjourney V1 を niji の窓口から使う形態とみられるが、モデル同一性の公式明言はない）",
+      "main_models": "画像は Niji 8（2026-11-24 公開、アニメ・東洋イラスト向けチューニング）。動画側のモデル名は未確認（niji 公式は公表していない。アカウント・サブスク・GPU時間・Web の Create 画面が Midjourney と完全共有で仕様も V1 Video Model と一致するため、実態は Midjourney V1 を niji の窓口から使う形態とみられるが、モデル同一性の公式明言はない）",
       "capabilities": [
         "テキスト→画像生成（アニメ・イラスト特化）",
         "キャラクター参照・スタイル参照（sref）、パーソナライゼーション",
         "画像編集（アップロード画像の編集、写真のアニメ化）",
+        "編集機能によるキャラクター固定（キャラクターシート＋背景の2枚指定で同一キャラを別背景に配置、Niji 8 で追加）",
         "画像→動画（開始フレーム必須、5秒のモーション、終了フレーム指定／ループ、Extend）",
         "アニメ OP のような複数カットの構成"
       ],
@@ -1667,7 +1668,7 @@
         "動画の仕様情報が乏しく、モデル名・解像度などの niji 公式ドキュメントがない",
         "Web／Discord には無料プラン・無料トライアルがない",
         "公式APIがなく業務組み込み不可",
-        "Niji 7 ではキャラクター参照（--cref）が未対応"
+        "Niji 8 では同じ言葉で多様なバリエーションが返る仕様に変更され、Niji 7 の「同じ言葉で同じキャラが返る」仕様は廃止。キャラ固定は編集機能で行う設計"
       ],
       "pricing": "Midjourney と共通のサブスクリプション（niji 独自の Web プランはなし）: Basic $10/月 / Standard $30/月 / Pro $60/月 / Mega $120/月。動画目当ての場合の確実な入口は Web の Basic $10/月。モバイルアプリ限定の Mini $4.99/月と初回20回無料生成あり（二次情報）。動画の消費は Midjourney V1 と同じ GPU 時間制とみられる（niji 側の公式単価表記は未確認）",
       "platforms": [
@@ -1683,7 +1684,7 @@
         "https://nijijourney.com/blog/niji-7",
         "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
       ],
-      "checked_date": "2026-11-05",
+      "checked_date": "2026-11-30",
       "scores": {
         "reasoning": 2,
         "writing": 1,
@@ -1811,7 +1812,7 @@
         "https://developers.openai.com/codex/pricing",
         "https://learn.chatgpt.com/codex/permissions"
       ],
-      "checked_date": "2026-11-23",
+      "checked_date": "2026-11-30",
       "scores": {
         "reasoning": 5,
         "writing": 2,
@@ -2205,7 +2206,7 @@
         "https://antigravity.google/docs/plans",
         "https://antigravity.google/docs/models/"
       ],
-      "checked_date": "2026-11-23",
+      "checked_date": "2026-11-30",
       "scores": {
         "reasoning": 4,
         "writing": 2,
