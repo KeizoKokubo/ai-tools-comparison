@@ -1,6 +1,6 @@
 {
   "title": "AIツール比較データ（公開版）",
-  "checked_date": "2026-11-30",
+  "checked_date": "2026-12-07",
   "note": "料金・モデル等は各社公式ページ等の公開情報に基づく（出典は各ツールに記載）。scores は調査に基づく編集部評価（1〜5）であり公式スペックではない。",
   "axes": [
     {
@@ -62,7 +62,7 @@
       "also_in": [],
       "character": "何でも首席の優等生",
       "summary": "文章・推論・コード・画像・音声・エージェント実行までをカバーする汎用チャットAIの代表格",
-      "main_models": "GPT-6 ファミリー（有料チャット向け GPT-6 Sol、無料／Go 向け GPT-6 Luna 等は二次情報）",
+      "main_models": "GPT-6 ファミリー（有料チャット向け GPT-6 Sol、無料／Go 向け GPT-6 Luna 等は二次情報）。API 単価表には GPT-6.2 Astra／Sol も掲載（Work／Codex 向け）。料金ページの比較表には GPT-5.6 系と GPT-5 Thinking Mini も並記",
       "capabilities": [
         "文章作成",
         "推論",
@@ -100,7 +100,7 @@
         "https://developers.openai.com/api/docs/pricing",
         "https://help.openai.com/ja-jp/articles/6950777-what-is-chatgpt-plus"
       ],
-      "checked_date": "2026-11-23",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 5,
         "writing": 5,
@@ -136,7 +136,8 @@
         "Web検索",
         "Research",
         "音声",
-        "文書・スライド作成（Claude Design／Slides／Docs）"
+        "文書・スライド作成（Claude Design／Slides／Docs）",
+        "Claude for Google Workspace（ベータ版）"
       ],
       "strengths": [
         "長文・コードの強さ",
@@ -161,7 +162,7 @@
         "https://claude.ai/pricing",
         "https://claude.com/ja/pricing"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 5,
         "writing": 5,
@@ -189,7 +190,7 @@
       ],
       "character": "学校中と顔が利く情報委員",
       "summary": "Google サービス群と一体化した、ネイティブ・マルチモーダルの汎用AI",
-      "main_models": "Gemini 4 Carbon（最上位、2026-11-10 GA、Ultra専用）、Gemini 4 Neon（2026-11-18発表。アプリでは Argon／3.1 Pro に代わる Pro以上の主力。API では Argon も存続）、Gemini 4 Hydrogen（2026-11-12 GA、全ティア・高速軽量）、Flash 系。画像＝Nano Banana 2、動画＝Veo 系、音楽＝Lyria 3.5",
+      "main_models": "Gemini 4 Carbon（最上位、2026-11-10 GA、Ultra専用）、Gemini 4 Neon（2026-11-18発表。アプリでは Argon／3.1 Pro に代わる Pro以上の主力。API では Argon は 2026-12-15 に非推奨化され Carbon へ自動ルーティング）、Gemini 4 Hydrogen（2026-11-12 GA、全ティア・高速軽量）、Flash 系。画像＝Nano Banana 2、動画＝Veo 系、音楽＝Lyria 3.5",
       "capabilities": [
         "テキスト／画像／音声／動画のマルチモーダル処理",
         "Deep Research",
@@ -227,7 +228,7 @@
         "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
         "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/"
       ],
-      "checked_date": "2026-11-23",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 4,
         "writing": 4,
@@ -255,7 +256,7 @@
       ],
       "character": "ちょっと不良っぽいアウトサイダー",
       "summary": "X のリアルタイム情報を核とする、率直な回答傾向の汎用AI",
-      "main_models": "Grok 4.7（API 公式ドキュメントのフラッグシップ。500k トークン文脈）。画像・動画＝Grok Imagine、音声＝Grok Voice",
+      "main_models": "Grok 4.7（API 公式ドキュメントのフラッグシップ。500k トークン文脈）。画像＝Grok Imagine 2.0、動画＝Grok Imagine Video 1.5 系、音声＝Grok Voice 3.0（2.0 は非推奨化）",
       "capabilities": [
         "X 投稿のリアルタイム検索・参照",
         "DeepSearch（Web＋X）",
@@ -289,7 +290,7 @@
         "https://docs.x.ai/developers/models",
         "https://docs.x.ai/developers/pricing"
       ],
-      "checked_date": "2026-11-09",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 4,
         "writing": 3,
@@ -574,23 +575,25 @@
       "also_in": [],
       "character": "自前工房を持つ写真家エンジニア",
       "summary": "API とオープンウェイトで使う開発者寄りの画像生成モデル群",
-      "main_models": "FLUX 3 世代が現行（FLUX 3 Image／FLUX 3 Image Klein）。FLUX.2 系も併売。編集特化 Kontext 系あり。一部は重み公開",
+      "main_models": "FLUX 3.1 Image が現行旗艦（2026-12-03 発表、Fast／Quality の2モード）。FLUX 3 世代も併売（FLUX 3 Image／FLUX 3 Image Klein）。FLUX.2 系も併売。編集特化 Kontext 系あり。一部は重み公開",
       "capabilities": [
         "画像生成",
         "画像編集（Kontext）",
+        "マスクベース編集と複数参照の一貫性（FLUX 3.1）",
         "文字描画",
         "自前ホスティング（重み公開版）"
       ],
       "strengths": [
         "写真らしさとプロンプト追従",
         "API 単価の安さ",
+        "FLUX 3.1 は 1MP を約3秒で生成・編集",
         "オープンウェイト版は自前GPU運用できプライバシー面で有利"
       ],
       "weaknesses": [
         "コンシューマ向け定額プランや専用アプリがなく開発者寄り",
         "バリアントごとにライセンスが異なる"
       ],
-      "pricing": "公式APIは従量制（サブスクなし）。FLUX 3 Image $0.048/枚（1K）、FLUX 3 Image Klein $0.009/枚（1K）（公式料金ページの計算例）。Kontext 系も併売。API無料枠は基本なし",
+      "pricing": "公式APIは従量制（サブスクなし）。FLUX 3.1 Image Fast $0.015/枚・Quality $0.030/枚（1MP。2026-12-03〜17 は 50% オフ、12-17〜31 は 25% オフのローンチプロモ）、FLUX 3 Image $0.048/枚（1K）、FLUX 3 Image Klein $0.009/枚（1K）（公式料金ページの計算例）。Kontext 系も併売。API無料枠は基本なし",
       "platforms": [
         "API",
         "Playground",
@@ -600,9 +603,10 @@
       "cautions": "重み公開版はバリアントごとのライセンス確認が必須。FLUX 3 Image Klein は FLUX Kommunity License（年商 $5M 未満は商用可）。FLUX.1 世代のライセンス整理（高速版 Apache 2.0、高性能版は非商用で商用は別途有償）は旧世代のもの",
       "sources": [
         "https://bfl.ai/pricing",
+        "https://bfl.ai/blog/flux-3-1",
         "https://invideo.io/blog/flux-ai-image-generator/"
       ],
-      "checked_date": "2026-11-09",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 2,
         "writing": 1,
@@ -990,7 +994,7 @@
         "https://www.genspark.ai/ja/helpcenter/membership-plans",
         "https://www.genspark.ai/business/pricing"
       ],
-      "checked_date": "2026-11-05",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 4,
         "writing": 4,
@@ -1078,7 +1082,7 @@
       ],
       "character": "段取り完璧な開発ディレクター",
       "summary": "仕様（スペック）を文書化してから実装する、スペック駆動開発のエージェントIDE",
-      "main_models": "デフォルトは Auto（モデルを混合しルーティング）。選択可能な例: GPT-5.6 系（Sol／Terra／Luna）、Claude Opus 5.5／Sonnet 5.5／Haiku 5.5、Claude Opus 5／Sonnet 5 系、Haiku 4.5、Claude Opus 4.8／4.7／4.5、Sonnet 4.6／4.0、Claude Fable 5.1（Enterprise 限定）、Grok 4.7、Kimi K3、MiniMax M2.5／M2.1、GLM-5、DeepSeek 3.2、Qwen3 Coder Next 等（公式モデル表）",
+      "main_models": "デフォルトは Auto（モデルを混合しルーティング）。選択可能な例: GPT-5.6 系（Sol／Terra／Luna）、Claude Opus 5.5／Sonnet 5.5／Haiku 5.5、Claude Opus 5／Sonnet 5 系、Haiku 4.5、Claude Opus 4.8／4.7／4.5、Sonnet 4.6／4.0、Claude Fable 5.1（Enterprise 限定）、Grok 4.7、Kimi K3、MiniMax M2.5／M2.1、GLM-5、DeepSeek 3.2、Qwen3 Coder Next、Amazon Ergo 等（公式モデル表）",
       "capabilities": [
         "スペック駆動開発（要件定義→設計→実装タスクの文書化）",
         "プロパティベーステストによる仕様整合の検証",
@@ -1114,7 +1118,7 @@
         "https://kiro.dev/faq/",
         "https://kiro.dev/docs/models/"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 3,
         "writing": 2,
@@ -1219,7 +1223,7 @@
         "Veo 3.1 Quality は1生成100クレジットと試行錯誤のコストが高い（2026-12-05 廃止予定）",
         "Web専用で Flow 自体の公開APIはない"
       ],
-      "pricing": "Flow 専用料金はなく Google AI プランに含まれる。無料 $0（毎日50クレジット、繰り越し不可）/ AI Plus $4.99/月（+200クレジット）/ AI Pro $19.99/月（+1,000）/ AI Ultra $99.99/月〜（+10,000〜）。生成単価は Veo 3.1 Lite 10クレジット（Ultra は5）、Omni Flash 1.2 は 360p 1クレジット/秒・720p 3クレジット/秒（最大10秒、全ユーザー。加入者は15秒まで）。Veo 3.1 Fast 20／Quality 100 は 2026-12-05 廃止予定のため参考値（公式ヘルプ）",
+      "pricing": "Flow 専用料金はなく Google AI プランに含まれる。無料 $0（毎日50クレジット、繰り越し不可）/ AI Plus $4.99/月（+200クレジット）/ AI Pro $19.99/月（+1,000）/ AI Ultra $99.99/月（+10,000）／$200/月（+25,000）。生成単価は Veo 3.1 Lite 10クレジット（Ultra は5）、Omni Flash 1.2 は 360p 1クレジット/秒・720p 3クレジット/秒（最大10秒、全ユーザー。加入者は15秒まで）。Veo 3.1 Fast 20／Quality 100 は 2026-12-05 廃止予定のため参考値（公式ヘルプ）",
       "platforms": [
         "Web（flow.google.com）"
       ],
@@ -1227,7 +1231,7 @@
       "sources": [
         "https://support.google.com/flow/answer/16526234?hl=en&ref_topic=16908930"
       ],
-      "checked_date": "2026-11-16",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 3,
         "writing": 2,
@@ -1328,9 +1332,9 @@
         "クレジット消費がモデル・複雑さ・入力長に左右されコスト予測が難しい",
         "有料の入口価格が Suno 等より高め",
         "基盤モデルの素性が開示されない",
-        "プラン表の価格・クレジット数が二次情報間で食い違う"
+        "プラン表の価格は動的表示で公式ページから直接抽出できず、金額・クレジット数は公式ページを読んだ複数情報源による（要公式再確認）"
       ],
-      "pricing": "無料あり（カード不要）。有料はクレジット制: Basic $18/月〜、Plus $38/月、Pro $89/月（月払い、二次情報）。Ultra の存在は App Store 課金一覧でのみ確認。公式料金ページのプラン表は動的表示で直接確認できず、価格・クレジット数は二次情報間で差異があるため要公式再確認",
+      "pricing": "無料あり（カード不要）。有料はクレジット制: Basic $18/月（6,300クレジット/月）、Plus $38/月（8,600）、Pro $89/月（14,400）、Ultra $199/月（27,400、年払いは $1,548・月換算 $129）。公式料金ページのプラン表は動的表示で金額を直接抽出できず、価格・クレジット数は公式ページを読んだ複数情報源による（公式ページのメタ情報は「Price: 18 to 199 USD」、2026-12-07 確認）",
       "platforms": [
         "Web（tunee.ai）",
         "iOS"
@@ -1341,7 +1345,7 @@
         "https://www.tunee.ai/pricing",
         "https://www.tunee.ai/terms-of-service"
       ],
-      "checked_date": "2026-11-05",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 3,
         "writing": 3,
@@ -1893,14 +1897,14 @@
     },
     {
       "id": "cursor",
-      "name": "Cursor",
+      "name": "Grok Build（旧 Cursor）",
       "url": "https://cursor.com/",
       "provider": "Anysphere, Inc.（現 SpaceX／SpaceXAI 傘下）",
       "category": "コード生成",
       "also_in": [],
       "character": "並列で班を回す敏腕班長",
       "summary": "コードベース全体を横断して複数ファイルを編集するエージェントを中核にした AI コードエディタ。現行は Grok・Cursor・X の統合サブスク「The X Subscription」の一部として販売される",
-      "main_models": "料金プール対象は Grok 4.7／4.6／4.5 と自社 Composer 2.5。他社モデル（Claude、GPT、Gemini 系等）は Premium 以上で API 定価の従量課金",
+      "main_models": "料金プール対象は Grok 4.7／4.6／4.5 と自社 Composer 2.5。他社モデル（Claude Fable 5.2／Haiku 5.5／Opus 5.5／Sonnet 5.5、Gemini 3.1 Pro／3.8 Flash／4 系、GPT-6／6.1／6.2 系、Muse Wonder 等）は Premium 以上で API 定価の従量課金",
       "capabilities": [
         "Agent（コードベース検索・ファイル読み書き・ターミナル実行・ブラウザ操作を行う自律エージェント）",
         "Projects（計画を立て複数エージェントへ委任する大きな仕事向けの仕組み）",
@@ -1924,7 +1928,7 @@
         "他社モデルは API 定価の従量課金で使い方次第でサブスク料を大きく上回り得る",
         "意味検索ベースの文脈取得は依存関係の厳密な影響範囲解析までは保証しない（二次情報の指摘）"
       ],
-      "pricing": "The X Subscription として販売（公式料金ページ・公式ドキュメントで確認）。Free $0（Agent 制限付き）/ Plus $8/月（自社系モデルのみ）/ Premium $30/月（プール4倍、Cloud Agents 等を解放、他社モデル従量可）/ Super $100/月（プール15倍）/ Ultra $200/月（プール50倍）。有料は Grok と共有の週次プール制で、他社モデル分はプリペイドクレジットで支払う。旧 Pro $20 は既存ユーザー向けレガシー",
+      "pricing": "The X Subscription として販売（公式料金ページ・公式ドキュメントで確認）。Free $0（Agent 制限付き）/ Plus $8/月（自社系モデルのみ）/ Premium $30/月（プール4倍、Cloud Agents 等を解放、他社モデル従量可）/ Super $100/月（プール15倍）/ Ultra $200/月（プール50倍）。有料は Grok と共有の週次プール制で、他社モデル分はプリペイドクレジットで支払う。Teams／Enterprise では対象の第三者モデル利用に API 価格＋ $0.25/1Mトークンの Grok Build Token Rate が上乗せされる。旧 Pro $20 は既存ユーザー向けレガシー",
       "platforms": [
         "デスクトップ IDE（macOS／Windows／Linux、VS Code 系フォーク）",
         "CLI",
@@ -1938,7 +1942,7 @@
         "https://cursor.com/docs/models",
         "https://cursor.com/docs/agent"
       ],
-      "checked_date": "2026-11-05",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 4,
         "writing": 2,
@@ -1963,7 +1967,7 @@
       "also_in": [],
       "character": "エージェント部隊の司令塔",
       "summary": "Cognition の AI IDE。Windsurf の後継として Devin Desktop に改称し、ローカルエージェント「Devin Local」とクラウドの自律エージェント「Devin」を、1つの司令塔（Agent Command Center）から管理する形態に進化した",
-      "main_models": "自社 SWE ファミリー（最新は SWE-2、Pro では追加料金なし。他に SWE-1.7 等と Tab 補完用の SWE-1-mini、文脈検索用の swe-grep）。他社フロンティアモデル（OpenAI、Claude、Gemini、SpaceXAI 等）も選択可能で、課金はモデルのトークンコストに基づく",
+      "main_models": "自社 SWE ファミリー（最新は SWE-2.1、2026-12-08 まで無料、その後 2027-01-30 まで割引料金、以降は定価。SWE-2 は 2026-12-01 から有料化。他に SWE-1.7 等と Tab 補完用の SWE-1-mini、文脈検索用の swe-grep）。他社フロンティアモデル（OpenAI、Claude、Gemini、SpaceXAI 等）も選択可能で、課金はモデルのトークンコストに基づく",
       "capabilities": [
         "Devin Local（Cascade の後継ローカルエージェント。複数ファイルの読み書き・編集、ターミナル操作、サブエージェント対応）",
         "Agent Command Center（ローカル／クラウドの全エージェントを Kanban で一元管理）",
@@ -1980,7 +1984,7 @@
         "ローカルとクラウドのエージェントを横断管理でき、大きなタスクを複数エージェントに分割して並行実行し PR 単位でレビューできる編成力",
         "Spaces でセッションをまたいで文脈を共有でき複数エージェント間の一貫性を保ちやすい",
         "DeepWiki と Fast Context の二段構えでコードベース全体の構造把握と関連コード取得が強い",
-        "自社 SWE-2 が Pro（$20）で追加料金なしに使え他社モデルも同じ画面で切り替えられる",
+        "自社 SWE-2.1 が Pro（$20）で期限付き無料（2026-12-08 まで、その後割引料金）で使え他社モデルも同じ画面で切り替えられる",
         "Windsurf／VS Code の設定と後方互換があり移行コストが低い"
       ],
       "weaknesses": [
@@ -1989,7 +1993,7 @@
         "JetBrains プラグインはメンテナンスモード",
         "Max は $200/月と個人向けとしては高額"
       ],
-      "pricing": "現行 Devin のプラン表で確認（公式料金ページ）。Free $0（エージェントは軽いクォータ、Tab 補完とインライン編集は無制限）/ Pro $20/月（クォータ増量、全モデル利用可、SWE-2 無料利用、Devin Cloud へのアクセス）/ Max $200/月 / Teams $80/月＋$40/席 / Enterprise 個別見積もり。有料枠は日次・週次でリフレッシュするクォータ制。Pro／Max／Teams には「Use your ChatGPT plan」特典あり（個人の ChatGPT Go／Plus／Pro を連携すると Devin 内の GPT モデル利用分が ChatGPT 側の利用枠で課金され Devin クォータを消費しない。2026-10-09 発表）",
+      "pricing": "現行 Devin のプラン表で確認（公式料金ページ）。Free $0（エージェントは軽いクォータ、Tab 補完とインライン編集は無制限）/ Pro $20/月（クォータ増量、全モデル利用可、SWE-2.1 期限付き無料利用、Devin Cloud へのアクセス）/ Max $200/月 / Teams $80/月フラット（100名まで、席単価なし）/ Enterprise 個別見積もり。有料枠は日次・週次でリフレッシュするクォータ制。Pro／Max／Teams には「Use your ChatGPT plan」特典あり（個人の ChatGPT Go／Plus／Pro を連携すると Devin 内の GPT モデル利用分が ChatGPT 側の利用枠で課金され Devin クォータを消費しない。2026-10-09 発表）",
       "platforms": [
         "デスクトップ IDE（macOS／Windows／Linux、アプリ名は「Devin」）",
         "Devin CLI",
@@ -2003,7 +2007,7 @@
         "https://devin.ai/blog/windsurf-is-now-devin-desktop",
         "https://docs.devin.ai/desktop/devin-desktop-faq"
       ],
-      "checked_date": "2026-11-23",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 4,
         "writing": 3,
@@ -2030,14 +2034,14 @@
       "summary": "Windows・Edge・Office の隅々に入り込んだ、Microsoft の消費者向け汎用AIアシスタント。中身は主に OpenAI のモデルで、モデル名ではなく「会話モード」で使い分ける設計。Microsoft 365 Copilot（法人向け）や Muse とは別製品",
       "main_models": "Microsoft が選定するモデル群（モデル名は原則非開示）。公式サポートで確認できる範囲では Smart モードが GPT-5、Think Deeper が OpenAI の最新推論モデル。一部機能に自社の MAI 系モデルも採用され始めている",
       "capabilities": [
-        "AIチャット（会話モード5種、Quick response／Think Deeper／Study and learn／Smart／Search）",
+        "AIチャット（会話モード5種、Quick response／Think Deeper／Guided Learning（旧 Study and learn）／Smart／Search）",
         "Web検索連携（Bing 基盤、出典リンク付き）",
         "画像生成・編集",
         "ファイルアップロードと解析（1会話あたり最大20ファイル・各50MB）",
         "Copilot Voice（音声会話）",
         "Copilot Vision（画面やカメラを見て助言）",
         "Copilot Pages（回答を編集できるキャンバス）",
-        "Deep Research（プラン依存）",
+        "Researcher（旧 Deep Research、プラン依存）",
         "コネクタ（OneDrive、Outlook、Gmail、Google Drive 等）",
         "Microsoft 365 アプリ内での利用（対象サブスク時）"
       ],
@@ -2070,7 +2074,7 @@
         "https://support.microsoft.com/en-us/microsoft-365-copilot/conversation-modes-in-microsoft-copilot",
         "https://support.microsoft.com/en-US/Microsoft-365-Copilot/about-microsoft-copilot-pro"
       ],
-      "checked_date": "2026-11-05",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 4,
         "writing": 4,
@@ -2164,7 +2168,7 @@
       "also_in": [],
       "character": "管制室から分身を一斉に放つ、Google 仕込みのオペレーター",
       "summary": "Google のエージェントファーストな開発プラットフォーム。複数エージェントを並行管制するデスクトップアプリを中心に、CLI・IDE・他エディタ拡張・SDK を共通のエージェント基盤で提供し、計画→実装→検証までをエージェントに委任する形態",
-      "main_models": "Gemini 系が中核。最上位は Gemini 4 Carbon（Ultra／Enterprise のみ、2026-11-10 GA）、Gemini 4 Neon（2026-11-18発表、Pro以上。新規会話の既定モデルで Orchestrator の既定プランナー）、Gemini 4 Argon（Pro 以上）、全プラン共通の基盤は Gemini 4 Hydrogen（2026-11-12 GA）と Gemini 3.8 Flash。Orchestrator（Neon 既定で計画・レビュー、Hydrogen が実装を担当する2モデル協調モード）も追加。他社モデルも選択可（Claude Sonnet 5.5／Opus 5.5 は Pro 以上。Claude 4.6 系と GPT-OSS-120b は公式ドキュメント上で 2026-11-30 に削除予定へ延期）。Enterprise 限定で Gemini 3.7 Flash／3.6 Flash／3.1 Pro も選択可",
+      "main_models": "Gemini 系が中核。最上位は Gemini 4 Carbon（Ultra／Enterprise のみ、2026-11-10 GA）、Gemini 4 Neon（2026-11-18発表、Pro以上。新規会話の既定モデルで Orchestrator の既定プランナー）、全プラン共通の基盤は Gemini 4 Hydrogen（2026-11-12 GA）。Gemini 4 Argon と Gemini 3.8 Flash は Enterprise 限定に縮小。GPT-OSS-120b と Claude 4.6 系は 2026-11-30 をもってモデル表から削除（施行確認済み）。Orchestrator（Neon 既定で計画・レビュー、Hydrogen が実装を担当する2モデル協調モード）も追加。他社モデルも選択可（Claude Sonnet 5.5／Opus 5.5 は Pro 以上）。Enterprise 限定で Gemini 3.7 Flash／3.6 Flash／3.1 Pro も選択可",
       "capabilities": [
         "複数エージェントの並行実行と管制（Antigravity App）",
         "Orchestrator（計画は Neon 既定・Carbon／Argon も選択可、実装は Hydrogen の2モデル協調）",
@@ -2186,12 +2190,12 @@
       ],
       "weaknesses": [
         "製品構成の変化が速い（2025-11 の IDE 単体から 2026-05 に App／CLI／SDK へ再編。IDE の Agent Manager は将来削除予定とされる）",
-        "使えるモデルの入れ替わりが激しい（無料枠の他社モデルは 2026-11-18 終了予定、最上位の Gemini 4 Argon は AI Pro 以上が必須）",
+        "使えるモデルの入れ替わりが激しい（無料枠の他社モデルは 2026-11-30 に削除、Gemini 4 Argon は Enterprise 限定に縮小）",
         "利用枠は週次上限＋有料は5時間ごとのリフレッシュで、消費がタスク量連動のため予測しにくい",
-        "BYOK 非対応で枠を増やす手段は Google AI プランと AI クレジットのみ",
+        "枠を増やす手段は Google AI プランと AI クレジットのほか、自身の Gemini API キー持ち込み（BYOK、App v2.38.0+）も可能",
         "ローンチ初期にセキュリティ研究者から複数の脆弱性が報告された経緯がある（いずれも修正済みとされる）"
       ],
-      "pricing": "Individual 無料 $0（Tab 補完・Command 無制限、週次レート制限あり）/ 有料は単体価格がなく Google AI プラン連動：Pro $19.99/月（5時間ごとのリフレッシュ、Gemini 4 Argon と Claude 5.5 系が解放）、Ultra 5x $99.99/月、Ultra 20x $199.99/月。組織向けは Gemini Enterprise 経由",
+      "pricing": "Individual 無料 $0（Tab 補完・Command 無制限、週次レート制限あり）/ 有料は単体価格がなく Google AI プラン連動：Pro $19.99/月（5時間ごとのリフレッシュ、Claude 5.5 系が解放）、Ultra 5x $99.99/月、Ultra 20x $199.99/月。組織向けは Gemini Enterprise 経由",
       "platforms": [
         "デスクトップ App（macOS / Windows / Linux）",
         "IDE（VS Code 系）",
@@ -2206,7 +2210,7 @@
         "https://antigravity.google/docs/plans",
         "https://antigravity.google/docs/models/"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-07",
       "scores": {
         "reasoning": 4,
         "writing": 2,
