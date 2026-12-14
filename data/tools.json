@@ -1,6 +1,6 @@
 {
   "title": "AIツール比較データ（公開版）",
-  "checked_date": "2026-12-07",
+  "checked_date": "2026-12-14",
   "note": "料金・モデル等は各社公式ページ等の公開情報に基づく（出典は各ツールに記載）。scores は調査に基づく編集部評価（1〜5）であり公式スペックではない。",
   "axes": [
     {
@@ -62,7 +62,7 @@
       "also_in": [],
       "character": "何でも首席の優等生",
       "summary": "文章・推論・コード・画像・音声・エージェント実行までをカバーする汎用チャットAIの代表格",
-      "main_models": "GPT-6 ファミリー（有料チャット向け GPT-6 Sol、無料／Go 向け GPT-6 Luna 等は二次情報）。API 単価表には GPT-6.2 Astra／Sol も掲載（Work／Codex 向け）。料金ページの比較表には GPT-5.6 系と GPT-5 Thinking Mini も並記",
+      "main_models": "GPT-6 ファミリー（新フラッグシップ GPT-6.3 Astra を 2026-12-11 に追加。有料チャット向け GPT-6 Sol、無料／Go 向け GPT-6 Luna 等は二次情報）。API 単価表には GPT-6.2 Astra／Sol も掲載（Work／Codex 向け）。料金ページの比較表には GPT-5.6 系と GPT-5 Thinking Mini も並記",
       "capabilities": [
         "文章作成",
         "推論",
@@ -94,13 +94,14 @@
         "Mac",
         "API"
       ],
-      "cautions": "個人プランは学習利用が既定オンで、Data Controls でオプトアウト可能（Temporary Chat は対象外）。Business／Enterprise／API は既定で学習に使われない",
+      "cautions": "個人プランは学習利用が既定オンで、Data Controls でオプトアウト可能（Temporary Chat は対象外）。Business／Enterprise／API は既定で学習に使われない。ChatGPT と Codex の利用枠は 2026年12月からトークン制で共有され段階的に適用中（公式ヘルプ。Instant chat は枠を消費しない）",
       "sources": [
         "https://openai.com/ja-JP/pricing/",
         "https://developers.openai.com/api/docs/pricing",
-        "https://help.openai.com/ja-jp/articles/6950777-what-is-chatgpt-plus"
+        "https://help.openai.com/ja-jp/articles/6950777-what-is-chatgpt-plus",
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
       ],
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 5,
         "writing": 5,
@@ -137,7 +138,8 @@
         "Research",
         "音声",
         "文書・スライド作成（Claude Design／Slides／Docs）",
-        "Claude for Google Workspace（ベータ版）"
+        "Claude for Google Workspace（ベータ版）",
+        "Claude Duet（2026-12-10 にリサーチプレビューを終了し正式提供。Pro／Max／Ultra／Team に同梱し Claude／Claude Code と利用枠を共有）"
       ],
       "strengths": [
         "長文・コードの強さ",
@@ -162,7 +164,7 @@
         "https://claude.ai/pricing",
         "https://claude.com/ja/pricing"
       ],
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 5,
         "writing": 5,
@@ -190,7 +192,7 @@
       ],
       "character": "学校中と顔が利く情報委員",
       "summary": "Google サービス群と一体化した、ネイティブ・マルチモーダルの汎用AI",
-      "main_models": "Gemini 4 Carbon（最上位、2026-11-10 GA、Ultra専用）、Gemini 4 Neon（2026-11-18発表。アプリでは Argon／3.1 Pro に代わる Pro以上の主力。API では Argon は 2026-12-15 に非推奨化され Carbon へ自動ルーティング）、Gemini 4 Hydrogen（2026-11-12 GA、全ティア・高速軽量）、Flash 系。画像＝Nano Banana 2、動画＝Veo 系、音楽＝Lyria 3.5",
+      "main_models": "Gemini 4 Carbon（最上位、2026-11-10 GA、Ultra専用）、Gemini 4 Neon（2026-11-18発表。アプリでは Argon／3.1 Pro に代わる Pro以上の主力。API では Argon は 2026-12-15 に非推奨化され Carbon へ自動ルーティング）、Gemini 4 Hydrogen（2026-11-12 GA、全ティア・高速軽量）、Flash 系。画像＝Nano Banana 3（2026-12-08 発表・同日展開）、動画＝Veo 系、音楽＝Lyria 3.5",
       "capabilities": [
         "テキスト／画像／音声／動画のマルチモーダル処理",
         "Deep Research",
@@ -226,9 +228,10 @@
         "https://one.google.com/about/google-ai-plans/",
         "https://gemini.google/jp/subscriptions/?hl=ja",
         "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-        "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/"
+        "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
       ],
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 4,
         "writing": 4,
@@ -471,7 +474,7 @@
       "also_in": [],
       "character": "美術部のエース",
       "summary": "芸術性・画風の完成度で定番の画像生成AI。短い動画生成も追加",
-      "main_models": "V8.2（2026-07-24 から現行既定。V8.1／V7／V6.1 も選択可）",
+      "main_models": "V9（2026-12-09 から現行既定。プロンプトは V8.2 の最大4倍長、Thinking（--thinking）、新規4Kアップスケーラ（最大4096px）を搭載し、編集は更新された V8.2 Edit Model 経由。HD画像のGPUコストは2分に増加。V8.2／V8.1／V7／V6.1 も選択可）",
       "capabilities": [
         "画像生成",
         "キャラクター／スタイル参照",
@@ -495,9 +498,10 @@
       "cautions": "有料プランで所有・商用利用可だが、年商 $100万超の企業は Pro／Mega 加入が所有の条件。プロンプトと生成物に広範なライセンス許諾条項あり",
       "sources": [
         "https://www.midjourney.com/",
-        "https://www.genie-artificiel.com/en/ai-tools/midjourney/"
+        "https://www.genie-artificiel.com/en/ai-tools/midjourney/",
+        "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
       ],
-      "checked_date": "2026-11-09",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 2,
         "writing": 1,
@@ -572,16 +576,19 @@
       "url": "https://bfl.ai/",
       "provider": "Black Forest Labs",
       "category": "画像生成",
-      "also_in": [],
+      "also_in": [
+        "動画生成"
+      ],
       "character": "自前工房を持つ写真家エンジニア",
       "summary": "API とオープンウェイトで使う開発者寄りの画像生成モデル群",
-      "main_models": "FLUX 3.1 Image が現行旗艦（2026-12-03 発表、Fast／Quality の2モード）。FLUX 3 世代も併売（FLUX 3 Image／FLUX 3 Image Klein）。FLUX.2 系も併売。編集特化 Kontext 系あり。一部は重み公開",
+      "main_models": "FLUX 3.1 Image が画像の現行旗艦（2026-12-03 発表、Fast／Quality の2モード）。動画では FLUX 3.1 Video が 2026-12-09 に GA（画像・動画・音声の参照を混在できる Omni Reference、音声付き出力、動画編集に対応）。FLUX 3 世代も併売（FLUX 3 Image／FLUX 3 Image Klein）。FLUX.2 系も併売。編集特化 Kontext 系あり。一部は重み公開",
       "capabilities": [
         "画像生成",
         "画像編集（Kontext）",
         "マスクベース編集と複数参照の一貫性（FLUX 3.1）",
         "文字描画",
-        "自前ホスティング（重み公開版）"
+        "自前ホスティング（重み公開版）",
+        "動画生成・動画編集（FLUX 3.1 Video、音声付き）"
       ],
       "strengths": [
         "写真らしさとプロンプト追従",
@@ -593,7 +600,7 @@
         "コンシューマ向け定額プランや専用アプリがなく開発者寄り",
         "バリアントごとにライセンスが異なる"
       ],
-      "pricing": "公式APIは従量制（サブスクなし）。FLUX 3.1 Image Fast $0.015/枚・Quality $0.030/枚（1MP。2026-12-03〜17 は 50% オフ、12-17〜31 は 25% オフのローンチプロモ）、FLUX 3 Image $0.048/枚（1K）、FLUX 3 Image Klein $0.009/枚（1K）（公式料金ページの計算例）。Kontext 系も併売。API無料枠は基本なし",
+      "pricing": "公式APIは従量制（サブスクなし）。FLUX 3.1 Image Fast $0.015/枚・Quality $0.030/枚（1MP。2026-12-03〜17 は 50% オフ、12-17〜31 は 25% オフのローンチプロモ）、FLUX 3 Image $0.048/枚（1K）、FLUX 3 Image Klein $0.009/枚（1K）（公式料金ページの計算例）。Kontext 系も併売。FLUX 3.1 Video は Quality $0.12/秒（HD）〜$0.41/秒（UHD）、Fast $0.10〜$0.39/秒（2026-12-23 まで 50% オフ）。API無料枠は基本なし",
       "platforms": [
         "API",
         "Playground",
@@ -604,9 +611,10 @@
       "sources": [
         "https://bfl.ai/pricing",
         "https://bfl.ai/blog/flux-3-1",
+        "https://bfl.ai/blog/flux-3-1-video",
         "https://invideo.io/blog/flux-ai-image-generator/"
       ],
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 2,
         "writing": 1,
@@ -929,13 +937,14 @@
         "macOS／Windows デスクトップアプリ",
         "Chrome拡張"
       ],
-      "cautions": "依頼は具体的に書くほどクレジット効率が良い（公式推奨）。簡易な質問は Chat Mode を使うこと。企業帰属（Meta買収の解消）については要再確認",
+      "cautions": "依頼は具体的に書くほどクレジット効率が良い（公式推奨）。簡易な質問は Chat Mode を使うこと。Meta との分離は公式ブログで確認済み（2026-09-01 に独立運営を再開）",
       "sources": [
         "https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus",
         "https://manus.im/docs/introduction/plans",
-        "https://manus.im/connectors/gmail"
+        "https://manus.im/connectors/gmail",
+        "https://manus.im/blog/a-note-to-our-users"
       ],
-      "checked_date": "2026-11-05",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 4,
         "writing": 4,
@@ -1082,7 +1091,7 @@
       ],
       "character": "段取り完璧な開発ディレクター",
       "summary": "仕様（スペック）を文書化してから実装する、スペック駆動開発のエージェントIDE",
-      "main_models": "デフォルトは Auto（モデルを混合しルーティング）。選択可能な例: GPT-5.6 系（Sol／Terra／Luna）、Claude Opus 5.5／Sonnet 5.5／Haiku 5.5、Claude Opus 5／Sonnet 5 系、Haiku 4.5、Claude Opus 4.8／4.7／4.5、Sonnet 4.6／4.0、Claude Fable 5.1（Enterprise 限定）、Grok 4.7、Kimi K3、MiniMax M2.5／M2.1、GLM-5、DeepSeek 3.2、Qwen3 Coder Next、Amazon Ergo 等（公式モデル表）",
+      "main_models": "デフォルトは Auto（モデルを混合しルーティング）。選択可能な例: GPT-5.6 系（Sol／Terra／Luna）、Claude Opus 5.5／Sonnet 5.5／Haiku 5.5、Claude Opus 5／Sonnet 5 系、Haiku 4.5、Claude Opus 4.6／Sonnet 4.5、Claude Opus 4.8／4.7／4.5、Sonnet 4.6／4.0、Claude Fable 5.1（Enterprise 限定）、Grok 4.7、Kimi K3、MiniMax M2.5／M2.1、GLM-5、DeepSeek 3.2、Qwen3 Coder Next、Amazon Ergo 等（公式モデル表）",
       "capabilities": [
         "スペック駆動開発（要件定義→設計→実装タスクの文書化）",
         "プロパティベーステストによる仕様整合の検証",
@@ -1118,7 +1127,7 @@
         "https://kiro.dev/faq/",
         "https://kiro.dev/docs/models/"
       ],
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 3,
         "writing": 2,
@@ -1200,7 +1209,7 @@
       "also_in": [],
       "character": "編集まで面倒を見る映画スタジオの所長",
       "summary": "Veo を映画制作のワークフローに落とし込んだ Google 公式の AI 映像制作スタジオ",
-      "main_models": "中核は Veo 3.1 Lite と Gemini Omni Flash 1.2（現行）。Veo 3.1 Fast／Quality と Omni Flash 1.1 は 2026-12-05 廃止予定。Veo Extend は 2026-11-05 廃止。画像に Nano Banana 系を統合した「製品」（モデルではない）",
+      "main_models": "中核は Veo 3.1 Lite と Gemini Omni Flash 1.2（現行）。Veo 3.1 Fast／Quality と Omni Flash 1.1 は廃止済み（2026-12-05 の予定どおり公式料金表から削除され、2026-12-14 に施行を確認）。Veo Extend は 2026-11-05 廃止。画像に Nano Banana 系（現行は Nano Banana 3）を統合した「製品」（モデルではない）",
       "capabilities": [
         "テキスト→動画",
         "Frames to Video（開始・終了フレーム指定）",
@@ -1220,10 +1229,10 @@
       ],
       "weaknesses": [
         "1クリップ最大8秒と短く長尺は継ぎ接ぎが前提（Omni Flash 1.2 では最大10秒・加入者は15秒）",
-        "Veo 3.1 Quality は1生成100クレジットと試行錯誤のコストが高い（2026-12-05 廃止予定）",
+        "Veo 3.1 Quality は1生成100クレジットと試行錯誤のコストが高かった（廃止済み）",
         "Web専用で Flow 自体の公開APIはない"
       ],
-      "pricing": "Flow 専用料金はなく Google AI プランに含まれる。無料 $0（毎日50クレジット、繰り越し不可）/ AI Plus $4.99/月（+200クレジット）/ AI Pro $19.99/月（+1,000）/ AI Ultra $99.99/月（+10,000）／$200/月（+25,000）。生成単価は Veo 3.1 Lite 10クレジット（Ultra は5）、Omni Flash 1.2 は 360p 1クレジット/秒・720p 3クレジット/秒（最大10秒、全ユーザー。加入者は15秒まで）。Veo 3.1 Fast 20／Quality 100 は 2026-12-05 廃止予定のため参考値（公式ヘルプ）",
+      "pricing": "Flow 専用料金はなく Google AI プランに含まれる。無料 $0（毎日50クレジット、繰り越し不可）/ AI Plus $4.99/月（+200クレジット）/ AI Pro $19.99/月（+1,000）/ AI Ultra $99.99/月（+10,000）／$200/月（+25,000）。生成単価は Veo 3.1 Lite 10クレジット（Ultra は5）、Omni Flash 1.2 は 360p 1クレジット/秒・720p 3クレジット/秒（最大10秒、全ユーザー。加入者は15秒まで）。Veo 3.1 Fast／Quality は廃止済みで公式料金表から削除（公式ヘルプ）",
       "platforms": [
         "Web（flow.google.com）"
       ],
@@ -1231,7 +1240,7 @@
       "sources": [
         "https://support.google.com/flow/answer/16526234?hl=en&ref_topic=16908930"
       ],
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 3,
         "writing": 2,
@@ -1779,7 +1788,7 @@
       "also_in": [],
       "character": "ローカルとクラウドを行き来する実装エージェント",
       "summary": "ChatGPT プランに含まれる OpenAI のコーディングエージェント。リポジトリ全体を対象に、複数ファイル編集・コマンド実行・テスト・PR レビューまでをローカルとクラウドの両環境で自律的に進める",
-      "main_models": "GPT-6 世代（GPT-6.2 Sol／GPT-6.2 Astra を 2026-11-17 に追加。従来の主力は GPT-6.1 Sol、Work／Codex では GPT-6.1 Terra も Plus 以上で利用可（2026-10-26 から、Chat では利用不可）。軽量枠に GPT-6 Luna。Free／Go は GPT-6 Luna のみ。公式料金ページの上限表による）",
+      "main_models": "GPT-6 世代（GPT-6.3 Astra を 2026-12-11 に追加。GPT-6.2 Sol／GPT-6.2 Astra は 2026-11-17 に追加。従来の主力は GPT-6.1 Sol、Work／Codex では GPT-6.1 Terra も Plus 以上で利用可（2026-10-26 から、Chat では利用不可）。軽量枠に GPT-6 Luna。Free／Go は GPT-6 Luna のみ。公式料金ページの上限表による）",
       "capabilities": [
         "リポジトリ全体を読み複数ファイルにまたがる編集・大規模リファクタリング・バグ修正",
         "ターミナル操作とテスト実行（ローカルはサンドボックス内）",
@@ -1816,7 +1825,7 @@
         "https://developers.openai.com/codex/pricing",
         "https://learn.chatgpt.com/codex/permissions"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 5,
         "writing": 2,
@@ -1904,7 +1913,7 @@
       "also_in": [],
       "character": "並列で班を回す敏腕班長",
       "summary": "コードベース全体を横断して複数ファイルを編集するエージェントを中核にした AI コードエディタ。現行は Grok・Cursor・X の統合サブスク「The X Subscription」の一部として販売される",
-      "main_models": "料金プール対象は Grok 4.7／4.6／4.5 と自社 Composer 2.5。他社モデル（Claude Fable 5.2／Haiku 5.5／Opus 5.5／Sonnet 5.5、Gemini 3.1 Pro／3.8 Flash／4 系、GPT-6／6.1／6.2 系、Muse Wonder 等）は Premium 以上で API 定価の従量課金",
+      "main_models": "料金プール対象は Grok 4.7／4.6／4.5 と自社 Composer 2.5。他社モデル（Claude Fable 5.2／Haiku 5.5／Opus 5.5／Sonnet 5.5、Gemini 3.1 Pro／3.8 Flash／4 系、GPT-6／6.1／6.2 系と GPT-6.3 Astra、Muse Ember 1.1／Wonder 等）は Premium 以上で API 定価の従量課金",
       "capabilities": [
         "Agent（コードベース検索・ファイル読み書き・ターミナル実行・ブラウザ操作を行う自律エージェント）",
         "Projects（計画を立て複数エージェントへ委任する大きな仕事向けの仕組み）",
@@ -1942,7 +1951,7 @@
         "https://cursor.com/docs/models",
         "https://cursor.com/docs/agent"
       ],
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 4,
         "writing": 2,
@@ -1967,7 +1976,7 @@
       "also_in": [],
       "character": "エージェント部隊の司令塔",
       "summary": "Cognition の AI IDE。Windsurf の後継として Devin Desktop に改称し、ローカルエージェント「Devin Local」とクラウドの自律エージェント「Devin」を、1つの司令塔（Agent Command Center）から管理する形態に進化した",
-      "main_models": "自社 SWE ファミリー（最新は SWE-2.1、2026-12-08 まで無料、その後 2027-01-30 まで割引料金、以降は定価。SWE-2 は 2026-12-01 から有料化。他に SWE-1.7 等と Tab 補完用の SWE-1-mini、文脈検索用の swe-grep）。他社フロンティアモデル（OpenAI、Claude、Gemini、SpaceXAI 等）も選択可能で、課金はモデルのトークンコストに基づく",
+      "main_models": "自社 SWE ファミリー（最新は SWE-2.1。Devin Desktop／CLI では Pro／Max／Teams で期限なし無料で、割引・定価の料金は trial プランのみに適用。SWE-2 と SWE-2 Flash も Pro／Max／Teams では期限なし無料。他に SWE-1.7 等と Tab 補完用の SWE-1-mini、文脈検索用の swe-grep）。他社フロンティアモデル（OpenAI、Claude、Gemini、SpaceXAI 等）も選択可能で、課金はモデルのトークンコストに基づく",
       "capabilities": [
         "Devin Local（Cascade の後継ローカルエージェント。複数ファイルの読み書き・編集、ターミナル操作、サブエージェント対応）",
         "Agent Command Center（ローカル／クラウドの全エージェントを Kanban で一元管理）",
@@ -1984,7 +1993,7 @@
         "ローカルとクラウドのエージェントを横断管理でき、大きなタスクを複数エージェントに分割して並行実行し PR 単位でレビューできる編成力",
         "Spaces でセッションをまたいで文脈を共有でき複数エージェント間の一貫性を保ちやすい",
         "DeepWiki と Fast Context の二段構えでコードベース全体の構造把握と関連コード取得が強い",
-        "自社 SWE-2.1 が Pro（$20）で期限付き無料（2026-12-08 まで、その後割引料金）で使え他社モデルも同じ画面で切り替えられる",
+        "自社 SWE-2.1 が Pro（$20）で期限なし無料で使え他社モデルも同じ画面で切り替えられる",
         "Windsurf／VS Code の設定と後方互換があり移行コストが低い"
       ],
       "weaknesses": [
@@ -1993,7 +2002,7 @@
         "JetBrains プラグインはメンテナンスモード",
         "Max は $200/月と個人向けとしては高額"
       ],
-      "pricing": "現行 Devin のプラン表で確認（公式料金ページ）。Free $0（エージェントは軽いクォータ、Tab 補完とインライン編集は無制限）/ Pro $20/月（クォータ増量、全モデル利用可、SWE-2.1 期限付き無料利用、Devin Cloud へのアクセス）/ Max $200/月 / Teams $80/月フラット（100名まで、席単価なし）/ Enterprise 個別見積もり。有料枠は日次・週次でリフレッシュするクォータ制。Pro／Max／Teams には「Use your ChatGPT plan」特典あり（個人の ChatGPT Go／Plus／Pro を連携すると Devin 内の GPT モデル利用分が ChatGPT 側の利用枠で課金され Devin クォータを消費しない。2026-10-09 発表）",
+      "pricing": "現行 Devin のプラン表で確認（公式料金ページ）。Free $0（エージェントは軽いクォータ、Tab 補完とインライン編集は無制限）/ Pro $20/月（クォータ増量、全モデル利用可、SWE-2.1 は Pro／Max／Teams で期限なし無料、Devin Cloud へのアクセス）/ Max $200/月 / Teams $80/月フラット（100名まで、席単価なし）/ Enterprise 個別見積もり。有料枠は日次・週次でリフレッシュするクォータ制。Pro／Max／Teams には「Use your ChatGPT plan」特典あり（個人の ChatGPT Go／Plus／Pro を連携すると Devin 内の GPT モデル利用分が ChatGPT 側の利用枠で課金され Devin クォータを消費しない。2026-10-09 発表）",
       "platforms": [
         "デスクトップ IDE（macOS／Windows／Linux、アプリ名は「Devin」）",
         "Devin CLI",
@@ -2005,9 +2014,9 @@
         "https://windsurf.com/",
         "https://windsurf.com/pricing",
         "https://devin.ai/blog/windsurf-is-now-devin-desktop",
-        "https://docs.devin.ai/desktop/devin-desktop-faq"
+        "https://docs.devin.ai/desktop/devin-desktop-faq, https://docs.devin.ai/desktop/models"
       ],
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 4,
         "writing": 3,
@@ -2168,7 +2177,7 @@
       "also_in": [],
       "character": "管制室から分身を一斉に放つ、Google 仕込みのオペレーター",
       "summary": "Google のエージェントファーストな開発プラットフォーム。複数エージェントを並行管制するデスクトップアプリを中心に、CLI・IDE・他エディタ拡張・SDK を共通のエージェント基盤で提供し、計画→実装→検証までをエージェントに委任する形態",
-      "main_models": "Gemini 系が中核。最上位は Gemini 4 Carbon（Ultra／Enterprise のみ、2026-11-10 GA）、Gemini 4 Neon（2026-11-18発表、Pro以上。新規会話の既定モデルで Orchestrator の既定プランナー）、全プラン共通の基盤は Gemini 4 Hydrogen（2026-11-12 GA）。Gemini 4 Argon と Gemini 3.8 Flash は Enterprise 限定に縮小。GPT-OSS-120b と Claude 4.6 系は 2026-11-30 をもってモデル表から削除（施行確認済み）。Orchestrator（Neon 既定で計画・レビュー、Hydrogen が実装を担当する2モデル協調モード）も追加。他社モデルも選択可（Claude Sonnet 5.5／Opus 5.5 は Pro 以上）。Enterprise 限定で Gemini 3.7 Flash／3.6 Flash／3.1 Pro も選択可",
+      "main_models": "Gemini 系が中核。最上位は Gemini 4 Carbon（2026-11-10 GA。当初 Ultra／Enterprise のみだったが有料 Google AI Pro でも利用可に拡大、2026-12-14 公式モデル表で確認）、Gemini 4 Neon（2026-11-18発表、Pro以上。新規会話の既定モデルで Orchestrator の既定プランナー）、全プラン共通の基盤は Gemini 4 Hydrogen（2026-11-12 GA）。Gemini 4 Argon と Gemini 3.8 Flash は Enterprise 限定に縮小。GPT-OSS-120b と Claude 4.6 系は 2026-11-30 をもってモデル表から削除（施行確認済み）。Orchestrator（Neon 既定で計画・レビュー、Hydrogen が実装を担当する2モデル協調モード）も追加。他社モデルも選択可（Claude Sonnet 5.5／Opus 5.5 は Pro 以上）。Enterprise 限定で Gemini 3.7 Flash／3.6 Flash／3.1 Pro も選択可",
       "capabilities": [
         "複数エージェントの並行実行と管制（Antigravity App）",
         "Orchestrator（計画は Neon 既定・Carbon／Argon も選択可、実装は Hydrogen の2モデル協調）",
@@ -2195,7 +2204,7 @@
         "枠を増やす手段は Google AI プランと AI クレジットのほか、自身の Gemini API キー持ち込み（BYOK、App v2.38.0+）も可能",
         "ローンチ初期にセキュリティ研究者から複数の脆弱性が報告された経緯がある（いずれも修正済みとされる）"
       ],
-      "pricing": "Individual 無料 $0（Tab 補完・Command 無制限、週次レート制限あり）/ 有料は単体価格がなく Google AI プラン連動：Pro $19.99/月（5時間ごとのリフレッシュ、Claude 5.5 系が解放）、Ultra 5x $99.99/月、Ultra 20x $199.99/月。組織向けは Gemini Enterprise 経由",
+      "pricing": "Individual 無料 $0（Tab 補完・Command 無制限、週次レート制限あり）/ 有料は単体価格がなく Google AI プラン連動：Pro $19.99/月（5時間ごとのリフレッシュ、Claude 5.5 系と Gemini 4 Carbon が解放）、Ultra 5x $99.99/月、Ultra 20x $199.99/月。組織向けは Gemini Enterprise 経由",
       "platforms": [
         "デスクトップ App（macOS / Windows / Linux）",
         "IDE（VS Code 系）",
@@ -2210,7 +2219,7 @@
         "https://antigravity.google/docs/plans",
         "https://antigravity.google/docs/models/"
       ],
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-14",
       "scores": {
         "reasoning": 4,
         "writing": 2,
