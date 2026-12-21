@@ -1,6 +1,6 @@
 {
   "title": "AIツール比較データ（公開版）",
-  "checked_date": "2026-12-14",
+  "checked_date": "2026-12-21",
   "note": "料金・モデル等は各社公式ページ等の公開情報に基づく（出典は各ツールに記載）。scores は調査に基づく編集部評価（1〜5）であり公式スペックではない。",
   "axes": [
     {
@@ -71,7 +71,7 @@
         "Deep Research",
         "ファイル解析",
         "画像生成",
-        "音声会話",
+        "音声会話（GPT-Live-1.2：2026-12-18 提供開始、有料プランの既定音声モデルでライブビデオ・画面共有対応。Free／Go は GPT-Live-1.2 Quip。旧 Advanced Voice は 2026-12 上旬に提供終了）",
         "エージェント実行（Work）",
         "カスタムGPT"
       ],
@@ -99,9 +99,10 @@
         "https://openai.com/ja-JP/pricing/",
         "https://developers.openai.com/api/docs/pricing",
         "https://help.openai.com/ja-jp/articles/6950777-what-is-chatgpt-plus",
-        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+        "https://openai.com/index/introducing-gpt-live-1-2/"
       ],
-      "checked_date": "2026-12-14",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 5,
         "writing": 5,
@@ -192,7 +193,7 @@
       ],
       "character": "学校中と顔が利く情報委員",
       "summary": "Google サービス群と一体化した、ネイティブ・マルチモーダルの汎用AI",
-      "main_models": "Gemini 4 Carbon（最上位、2026-11-10 GA、Ultra専用）、Gemini 4 Neon（2026-11-18発表。アプリでは Argon／3.1 Pro に代わる Pro以上の主力。API では Argon は 2026-12-15 に非推奨化され Carbon へ自動ルーティング）、Gemini 4 Hydrogen（2026-11-12 GA、全ティア・高速軽量）、Flash 系。画像＝Nano Banana 3（2026-12-08 発表・同日展開）、動画＝Veo 系、音楽＝Lyria 3.5",
+      "main_models": "Gemini 4 Carbon（最上位、2026-11-10 GA、Ultra専用）、Gemini 4 Neon（2026-11-18発表。アプリでは Argon／3.1 Pro に代わる Pro以上の主力。API では Argon は 2026-12-15 に非推奨化され Carbon へ自動ルーティング）、Gemini 4 Hydrogen（2026-11-12 GA、全ティア・高速軽量）、Gemini Helium（2026-12-18 リリース。Hydrogen の後継と位置づけられ、API では $1.50/$7.50 per 1M・1M文脈。Google AI プランでは AI Plus の対象モデルとして表示）、Flash 系。画像＝Nano Banana 3（2026-12-08 発表・同日展開）、動画＝Veo 系、音楽＝Lyria 3.5（Ultra は Lyria 4、2026-12-15 GA）",
       "capabilities": [
         "テキスト／画像／音声／動画のマルチモーダル処理",
         "Deep Research",
@@ -229,9 +230,11 @@
         "https://gemini.google/jp/subscriptions/?hl=ja",
         "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
         "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://ai.google.dev/gemini-api/docs/deprecations",
+        "https://ai.google.dev/gemini-api/docs/pricing"
       ],
-      "checked_date": "2026-12-14",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 4,
         "writing": 4,
@@ -344,9 +347,10 @@
       ],
       "cautions": "Enterprise 以外のプランでは入力・出力を Runway が学習・改善に利用できる条項があるとされる（要公式再確認）。機密素材の投入に注意",
       "sources": [
-        "https://docs.dev.runwayml.com/guides/pricing/"
+        "https://docs.dev.runwayml.com/guides/pricing/",
+        "https://docs.dev.runwayml.com/changelog/"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 2,
         "writing": 1,
@@ -371,7 +375,7 @@
       "also_in": [],
       "character": "勢いのある新進映像クリエイター",
       "summary": "長めのクリップと制御性、価格対性能に強みを持つ動画生成AI",
-      "main_models": "Kling 4.0（2026-10-15 正式公開、現行旗艦。30秒生成・ネイティブ音声・Omni 参照対応）／Kling 3.0 系も併用可。4.0 Flash は年額 Ultra+ で早期アクセス",
+      "main_models": "Kling 4.0（2026-10-15 正式公開、現行旗艦。30秒生成・ネイティブ音声・Omni 参照対応）／Kling 4.5 Preview（2026-12-14 公開。旗艦の正式後継ではなく Preview で、最大45秒生成・プロンプト最大16,000トークン、サブスクライバー先行）／Kling 3.0 系も併用可。4.0 Flash は年額 Ultra+ で早期アクセス",
       "capabilities": [
         "テキスト／画像→動画",
         "画像生成（Kling Image 4.0／Kolors 系）",
@@ -399,9 +403,10 @@
       "cautions": "商用利用は有料プラン側。中国企業提供のためデータ取扱いポリシーの確認が推奨される",
       "sources": [
         "https://kling.ai/app/membership/membership-plan",
-        "https://kling.ai/dev/pricing"
+        "https://kling.ai/dev/pricing",
+        "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 2,
         "writing": 1,
@@ -600,7 +605,7 @@
         "コンシューマ向け定額プランや専用アプリがなく開発者寄り",
         "バリアントごとにライセンスが異なる"
       ],
-      "pricing": "公式APIは従量制（サブスクなし）。FLUX 3.1 Image Fast $0.015/枚・Quality $0.030/枚（1MP。2026-12-03〜17 は 50% オフ、12-17〜31 は 25% オフのローンチプロモ）、FLUX 3 Image $0.048/枚（1K）、FLUX 3 Image Klein $0.009/枚（1K）（公式料金ページの計算例）。Kontext 系も併売。FLUX 3.1 Video は Quality $0.12/秒（HD）〜$0.41/秒（UHD）、Fast $0.10〜$0.39/秒（2026-12-23 まで 50% オフ）。API無料枠は基本なし",
+      "pricing": "公式APIは従量制（サブスクなし）。FLUX 3.1 Image Fast $0.015/枚・Quality $0.030/枚（1MP。2026-12-03〜17 は 50% オフ、12-17〜31 は 25% オフのローンチプロモ）、FLUX 3 Image $0.048/枚（1K）、FLUX 3 Image Klein $0.009/枚（1K）（公式料金ページの計算例）。Kontext 系も併売。FLUX 3.1 Video は Quality $0.12/秒（HD）〜$0.41/秒（UHD）、Fast $0.10〜$0.39/秒（2026-12-23 まで 50% オフ、その後 2027-01-06 まで 25% オフ。公式 Release Notes、2026-12-21 確認）。API無料枠は基本なし",
       "platforms": [
         "API",
         "Playground",
@@ -614,7 +619,7 @@
         "https://bfl.ai/blog/flux-3-1-video",
         "https://invideo.io/blog/flux-ai-image-generator/"
       ],
-      "checked_date": "2026-12-14",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 2,
         "writing": 1,
@@ -639,7 +644,7 @@
       "also_in": [],
       "character": "軽音部の人気者",
       "summary": "歌詞とスタイル指定からボーカル入り楽曲を丸ごと生成する音楽AI",
-      "main_models": "v6 系（v6・v6-wild は Pro／Premier 向け、v6-mini は無料含む全ユーザー。2026-09-09 発表、旧 v4〜v5.5 は新規生成から廃止）。上位にブラウザ DAW「Suno Studio」",
+      "main_models": "v6.1 系（v6.1・v6.1-wild は Pro／Premier／Platinum 向けに 2026-12-14 ロールアウト開始とされる。v6・v6-wild も併存、v6-mini は無料含む全ユーザー。v6 系は 2026-09-09 発表、旧 v4〜v5.5 は新規生成から廃止）。上位にブラウザ DAW「Suno Studio」",
       "capabilities": [
         "作詞・作曲・歌唱までの一貫生成",
         "ステム分離",
@@ -666,7 +671,7 @@
         "https://suno.com/pricing",
         "https://www.theaitools.tech/2026/10/is-suno-free-for-commercial-use.html"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 2,
         "writing": 2,
@@ -745,7 +750,8 @@
         "画像編集・消去（Magic Edit／Eraser）",
         "背景除去",
         "画像・動画生成（Magic Media）",
-        "文章生成（Magic Write）"
+        "文章生成（Magic Write）",
+        "Dream Lab（画像・動画・音声の統合生成スタジオ。15以上のモデルを1つのセレクタで提供。2026-12-15 のリニューアル日は二次情報）"
       ],
       "strengths": [
         "テンプレート＋AI 補助で一貫制作できる手軽さ",
@@ -767,7 +773,7 @@
         "https://www.canva.com/pricing/",
         "https://www.eesel.ai/blog/canva-ai-pricing"
       ],
-      "checked_date": "2026-11-23",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 3,
         "writing": 3,
@@ -853,7 +859,7 @@
       ],
       "character": "専属の執事エージェント",
       "summary": "専用コンピューターを持ち、覚えて・考えて・実行する個人専属エージェント",
-      "main_models": "Muse Spark / Muse Wonder（有料プランでは両モデルが使われる）",
+      "main_models": "Muse Spark / Muse Wonder（有料プランでは両モデルが使われる）。メディア生成は Muse Image 2／Muse Video 2（2026-12-16 発表。Video 2 は音声同期つき最大30秒・マルチショット・自然言語での動画編集、Image 2 は写実寄りの画像生成・編集）",
       "capabilities": [
         "目標ベースの計画立案と自律実行",
         "ブラウザ操作・フォーム入力・交渉代行",
@@ -883,9 +889,10 @@
       ],
       "cautions": "接続は1サービスずつ段階的に行う前提。承認フローがあるとはいえ送信・購入の最終確認を怠らないこと。権限の棚卸しが必要",
       "sources": [
-        "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent"
+        "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent",
+        "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
       ],
-      "checked_date": "2026-11-05",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 4,
         "writing": 4,
@@ -1152,7 +1159,7 @@
       "also_in": [],
       "character": "長回し自慢の撮影監督",
       "summary": "音声と映像を同時生成し、1回最大30秒と多数の参照素材を扱える ByteDance の動画生成モデルファミリー（単体アプリはなく Dreamina 等のアプリか BytePlus API 経由で利用）",
-      "main_models": "Seedance 2.5（現行フラッグシップ、2026-07-31 公式発表）。Seedance 2.5 Flash（2026-11-12 発表、API は 2026-11-15 に BytePlus ModelArk で開通。旗艦の軽量・高速版で約2倍速・約34%安い。480p／720p のみ）。2.0 系・1.5 Pro・1.0 Pro 系も API で提供継続",
+      "main_models": "Seedance 2.6（BytePlus 公式ドキュメントに 2026-12-18 更新で正式収載。4–30秒、最大4K 10-bit。発表日 2026-12-16 は二次情報）。Seedance 2.5（前旗艦、2026-07-31 公式発表）。Seedance 2.5 Flash（2026-11-12 発表、API は 2026-11-15 に BytePlus ModelArk で開通。旗艦の軽量・高速版で約2倍速・約34%安い。480p／720p のみ）。2.0 系・1.5 Pro・1.0 Pro 系も API で提供継続",
       "capabilities": [
         "テキスト／画像／リファレンス→動画",
         "音声と映像の同時生成",
@@ -1172,7 +1179,7 @@
         "公式APIは米国で利用不可とされる（二次情報）",
         "Dreamina の料金表示は地域・キャンペーンで変動が大きい（二次情報）"
       ],
-      "pricing": "Dreamina: 日次無料クレジットあり（日本225/日との公式発信）。有料はクレジット制（Basic 月1,575クレジット〜、月額表示は $15／$19 等の揺れあり・要公式再確認）。API（BytePlus ModelArk）: 従量制で Seedance 2.5 が $10.70/100万トークン（公式試算では5秒720p ≒ $1.156/クリップ）",
+      "pricing": "Dreamina: 日次無料クレジットあり（日本225/日との公式発信）。有料はクレジット制（Basic 月1,575クレジット〜、月額表示は $15／$19 等の揺れあり・要公式再確認）。API（BytePlus ModelArk）: 従量制で Seedance 2.5 が $10.70/100万トークン（公式試算では5秒720p ≒ $1.156/クリップ）。Seedance 2.6 は解像度別で 720p $11.70／1080p $12.80／4K $5.20 per 100万トークン（動画入力なし。BytePlus 公式ドキュメント、2026-12-21 確認）",
       "platforms": [
         "Web（Dreamina、Jimeng）",
         "iOS",
@@ -1182,9 +1189,10 @@
       "cautions": "「Seedance」を名乗る非公式サイト・転売サービスが多い。公式の入口は seed.bytedance.com、Dreamina、BytePlus 等に限られる。地域制限が強く、日本から使えるモデル・プランは利用時点で要確認。商用利用や透かしは利用アプリ側のプランと規約で決まる",
       "sources": [
         "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
-        "https://seed.bytedance.com/seedance2_5"
+        "https://seed.bytedance.com/seedance2_5",
+        "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-list"
       ],
-      "checked_date": "2026-11-23",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 2,
         "writing": 1,
@@ -1379,7 +1387,7 @@
       "also_in": [],
       "character": "最新機材持ちの音楽プロデューサー",
       "summary": "AIプロデューサー「Producer」と対話しながらフルレングスのボーカル曲を作り、部分編集・カバー化・ステム書き出し・MV化まで行える Google の音楽制作スタジオ（動画の Google Flow とは別製品で Flow ファミリーの一員）",
-      "main_models": "Lyria 3.5（現行の旗艦・既定）。作詞の Ghostwriter、進行役の Producer エージェント、MV生成に Gemini Omni／Veo 系を併用",
+      "main_models": "Lyria 4（現行の旗艦・既定。2026-12-15 リリース、Flow Music で同日提供開始。最大5分まで多ターン改訂、音声入力参照、ステム生成・差し替え／targeted inpainting 対応）。前旗艦は Lyria 3.5。作詞の Ghostwriter、進行役の Producer エージェント、MV生成に Gemini Omni／Veo 系を併用",
       "capabilities": [
         "テキスト／画像／音声プロンプトからの楽曲生成",
         "Producer エージェントとの対話編集",
@@ -1390,7 +1398,7 @@
         "Gemini Omni によるMV制作"
       ],
       "strengths": [
-        "最新音楽モデル Lyria 3.5 にいち早く触れられる",
+        "最新音楽モデル Lyria 4 にいち早く触れられる",
         "無料でも中核機能がほぼ全部入りでプラン差は実質クレジット量と同時生成数だけ",
         "Google AI プラン加入者は追加契約なしに特典が使える",
         "部分編集と Covers で「作った後の直しやすさ」が強い"
@@ -1409,9 +1417,10 @@
       "sources": [
         "https://www.flowmusic.app/",
         "https://www.flowmusic.app/pricing",
-        "https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5/"
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5/",
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
       ],
-      "checked_date": "2026-11-05",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 4,
         "writing": 3,
@@ -1497,7 +1506,8 @@
         "効果音専用モデル Small SFX の自己ホスト",
         "音声アップロードを起点にした生成・編集",
         "DAWプラグインでの生成",
-        "API 経由の text-to-audio 等"
+        "API 経由の text-to-audio 等",
+        "Signature Models（自前音源でモデルを適応させる LoRA。2026-12-17 開始、最大14モデルのブレンド可）"
       ],
       "strengths": [
         "学習データがライセンス済み（AudioSparx＋Freesound）と公式が明示し権利面の説明が手厚い",
@@ -1511,7 +1521,7 @@
         "クレジットは繰り越しなし",
         "オープンウェイトの商用利用は Community License の収益条件に縛られる"
       ],
-      "pricing": "ホスト型サブスク（公式料金ページで直接確認）: Free $0（50クレジット）/ Solo $12（660）/ Session $30（1,800）/ Producer $90（6,000）/ Studio $199（14,000）。全プランに Web アプリと DAW プラグインを含み、料金ページ上は全プラン Commercial license 表示。開発者API は 8クレジット/回（$0.08、2026-10 改定、二次情報）。オープンウェイトは年商 $1M 未満の組織は商用可（Community License）",
+      "pricing": "ホスト型サブスク（公式料金ページで直接確認）: Free $0（50クレジット）/ Solo $12（660）/ Session $30（1,800）/ Producer $90（6,000）/ Studio $199（14,000）。全プランに Web アプリと DAW プラグインを含み、料金ページ上は全プラン Commercial license 表示。開発者API は 8クレジット/回（$0.08、2026-10 改定、二次情報）。Signature Models は学習がトラック数に応じ 300〜600クレジット（成功時のみ）、生成は Signature Model 1個につき +2クレジット（公式料金ページ、2026-12-17 更新で確認）。オープンウェイトは年商 $1M 未満の組織は商用可（Community License）",
       "platforms": [
         "Web（stableaudio.com）",
         "DAWプラグイン",
@@ -1521,9 +1531,10 @@
       "cautions": "ライセンスの読み分けが必須: ホスト型の商用ライセンス、API の条件、オープンウェイトの Community License（年商 $1M の境界）は別物。無料プランの商用可否は情報源で記述が割れている時期があり、商用案件では現行の利用規約で必ず確認すること。旧体系（〜2026-08）の料金・権利情報は失効している可能性が高い",
       "sources": [
         "https://stableaudio.com/pricing",
-        "https://stability.ai/explainers"
+        "https://stability.ai/explainers",
+        "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
       ],
-      "checked_date": "2026-11-05",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 2,
         "writing": 1,
@@ -1722,7 +1733,7 @@
       "also_in": [],
       "character": "出典を必ず添える俊足リサーチャー",
       "summary": "出典リンク付きで即答する「回答エンジン」型AI検索の代表格。自社 Sonar と各社フロンティアモデルを使い分け、Deep Research からエージェント実行まで調査業務を広く担う",
-      "main_models": "既定は自社 Sonar 系（検索特化）。有料プランの Search では他社モデルも選択可能（Pro: GPT-6.2 Sol、Gemini 4 Neon、Claude Sonnet 5.5、Kimi K3、GLM 5.3、Grok 4.7、Nemotron 3.5 Super VL 等。Max で GPT-6.2 Astra、Gemini 4 Carbon、Claude Opus 5.5、Claude Fable 5.2 等が追加。公式ヘルプセンターの 2026-11-19 時点の表で、顔ぶれは変更されうると公式明記）",
+      "main_models": "既定は自社 Sonar 系（検索特化）。有料プランの Search では他社モデルも選択可能（Pro: GPT-6.2 Sol、Gemini 4 Neon、Claude Sonnet 5.5、Kimi K3、GLM 5.3、Grok 4.7、Nemotron 3.5 Super VL 等。Max で GPT-6.3 Astra（2026-12-14 更新の公式ヘルプで高度なモデルの例として明記。従来は GPT-6.2 Astra）、Gemini 4 Carbon、Claude Opus 5.5、Claude Fable 5.2 等が追加。公式ヘルプセンターの 2026-11-19 時点の表で、顔ぶれは変更されうると公式明記）",
       "capabilities": [
         "AI検索（全回答に出典・引用リンク付き、Pro Search で深度向上）",
         "Deep Research（多段検索と推論によるレポート生成）",
@@ -1763,7 +1774,7 @@
         "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
         "https://docs.perplexity.ai/docs/agent-api/models"
       ],
-      "checked_date": "2026-11-23",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 4,
         "writing": 4,
@@ -1859,7 +1870,10 @@
         "複数タスクの同時並行実行とサブエージェント分担",
         "CLAUDE.md によるプロジェクト指示の常駐（設定と MCP は全提供面で共有）",
         "CI/CD 連携（GitHub Actions／GitLab CI による PR レビュー自動化）",
-        "スケジュール実行、Slack からのバグ報告→PR 化"
+        "スケジュール実行、Slack からのバグ報告→PR 化",
+        "音声会話（ベータ、2026-12-15 開始。Web／デスクトップで音声で指示・報告が可能）",
+        "SSHセッション（2026-12-15 に一般提供。デスクトップの Code タブから自分のリモートマシン上で実行）",
+        "MCPイベント（ベータ、2026-12-15 開始。MCPサーバーのイベントを購読して反応）"
       ],
       "strengths": [
         "リポジトリ全体を対象に import をたどりテストを回しながら進める進め方で、長時間の移行作業を想定タスクとして公式が明示している",
@@ -1886,9 +1900,10 @@
       "cautions": "利用枠が Claude チャットと同一プールのため、日常のチャット利用がコーディング枠を圧迫する。上限の絶対値が公式に示されず消費ペースの予測がしにくい。Fast mode は research preview で単価が高い",
       "sources": [
         "https://claude.com/product/claude-code",
-        "https://claude.com/pricing"
+        "https://claude.com/pricing",
+        "https://claude.com/changelog/voice-conversations-in-claude-code"
       ],
-      "checked_date": "2026-11-05",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 5,
         "writing": 2,
@@ -1913,7 +1928,7 @@
       "also_in": [],
       "character": "並列で班を回す敏腕班長",
       "summary": "コードベース全体を横断して複数ファイルを編集するエージェントを中核にした AI コードエディタ。現行は Grok・Cursor・X の統合サブスク「The X Subscription」の一部として販売される",
-      "main_models": "料金プール対象は Grok 4.7／4.6／4.5 と自社 Composer 2.5。他社モデル（Claude Fable 5.2／Haiku 5.5／Opus 5.5／Sonnet 5.5、Gemini 3.1 Pro／3.8 Flash／4 系、GPT-6／6.1／6.2 系と GPT-6.3 Astra、Muse Ember 1.1／Wonder 等）は Premium 以上で API 定価の従量課金",
+      "main_models": "料金プール対象は Grok 4.7／4.6／4.5 と自社 Composer 2.5。他社モデル（Claude Fable 5.2／Haiku 5.5／Opus 5.5／Sonnet 5.5、Gemini 3.1 Pro／3.8 Flash／4 系と Gemini Helium（2026-12-18 追加、$1.5／$7.5 per 1M）、GPT-6／6.1／6.2 系と GPT-6.3 Astra、Muse Ember 1.1／Wonder 等）は Premium 以上で API 定価の従量課金",
       "capabilities": [
         "Agent（コードベース検索・ファイル読み書き・ターミナル実行・ブラウザ操作を行う自律エージェント）",
         "Projects（計画を立て複数エージェントへ委任する大きな仕事向けの仕組み）",
@@ -1951,7 +1966,7 @@
         "https://cursor.com/docs/models",
         "https://cursor.com/docs/agent"
       ],
-      "checked_date": "2026-12-14",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 4,
         "writing": 2,
@@ -2108,7 +2123,7 @@
       "also_in": [],
       "character": "パリ生まれの俊足な猫系オープン派",
       "summary": "フランス発・オープンウェイト志向の汎用チャット／エージェント。旧称 Le Chat。チャットに仕事用エージェント（Work Mode）とコーディングエージェント（Code Mode）を同梱し、EU 域内ホスティングと高速応答を売りにする",
-      "main_models": "フラッグシップ系 Mistral モデル群。現行フラッグシップは Mistral Large 4（2026-10、オープンウェイト、MoE 52B active／総1.05T、1Mコンテキスト）。Vibe の既定モデルは Mistral Medium（公式料金ページ FAQ で「For most tasks and coding: Mistral Medium」と明示）。Medium 3.5 は 2026-10-31 に deprecated、2027-04-30 に提供終了予定。他に Small 系、Ministral 系、音声の Voxtral、コード特化の Codestral／Devstral 系",
+      "main_models": "フラッグシップ系 Mistral モデル群。現行フラッグシップは Mistral Large 4（2026-10、オープンウェイト、MoE 52B active／総1.05T、1Mコンテキスト）。Vibe の既定モデルは Mistral Medium（公式料金ページ FAQ で「For most tasks and coding: Mistral Medium」と明示）。Medium 3.5 は 2026-10-31 に deprecated、2027-04-30 に提供終了予定。他に Small 系、Ministral 系、音声の Voxtral、コード特化の Codestral／Devstral 系、小型系 Mistral 5 Nano／Mistral 5 Flash（v5.0、オープンウェイト MoE。公式モデル一覧に掲載。2026-12-17 のパブリックプレビュー発表は二次情報）",
       "capabilities": [
         "AIチャット（Chat モード、Work Mode へ統合予定と公式発表）",
         "Work Mode（計画提示→承認→コネクタ横断で実行するタスクエージェント）",
@@ -2152,7 +2167,7 @@
         "https://mistral.ai/news/vibe-agent/",
         "https://docs.mistral.ai/models/mistral-large-4-0"
       ],
-      "checked_date": "2026-11-16",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 4,
         "writing": 4,
@@ -2177,7 +2192,7 @@
       "also_in": [],
       "character": "管制室から分身を一斉に放つ、Google 仕込みのオペレーター",
       "summary": "Google のエージェントファーストな開発プラットフォーム。複数エージェントを並行管制するデスクトップアプリを中心に、CLI・IDE・他エディタ拡張・SDK を共通のエージェント基盤で提供し、計画→実装→検証までをエージェントに委任する形態",
-      "main_models": "Gemini 系が中核。最上位は Gemini 4 Carbon（2026-11-10 GA。当初 Ultra／Enterprise のみだったが有料 Google AI Pro でも利用可に拡大、2026-12-14 公式モデル表で確認）、Gemini 4 Neon（2026-11-18発表、Pro以上。新規会話の既定モデルで Orchestrator の既定プランナー）、全プラン共通の基盤は Gemini 4 Hydrogen（2026-11-12 GA）。Gemini 4 Argon と Gemini 3.8 Flash は Enterprise 限定に縮小。GPT-OSS-120b と Claude 4.6 系は 2026-11-30 をもってモデル表から削除（施行確認済み）。Orchestrator（Neon 既定で計画・レビュー、Hydrogen が実装を担当する2モデル協調モード）も追加。他社モデルも選択可（Claude Sonnet 5.5／Opus 5.5 は Pro 以上）。Enterprise 限定で Gemini 3.7 Flash／3.6 Flash／3.1 Pro も選択可",
+      "main_models": "Gemini 系が中核。最上位は Gemini 4 Carbon（2026-11-10 GA。当初 Ultra／Enterprise のみだったが有料 Google AI Pro でも利用可に拡大、2026-12-14 公式モデル表で確認）、Gemini 4 Neon（2026-11-18発表、Pro以上。新規会話の既定モデルで Orchestrator の既定プランナー）、全プラン共通の基盤は Gemini 4 Hydrogen（2026-11-12 GA）と Gemini Helium（2026-12-18 追加。全プランで利用可で、Free／AI Plus／標準 Pro トライアルでは既定モデル。Antigravity 内では最大512K文脈）。Gemini 4 Argon と Gemini 3.8 Flash は Enterprise 限定に縮小。GPT-OSS-120b と Claude 4.6 系は 2026-11-30 をもってモデル表から削除（施行確認済み）。Orchestrator（Neon 既定で計画・レビュー、Hydrogen が実装を担当する2モデル協調モード）も追加。他社モデルも選択可（Claude Sonnet 5.5／Opus 5.5 は Pro 以上）。Enterprise 限定で Gemini 3.7 Flash／3.6 Flash／3.1 Pro も選択可",
       "capabilities": [
         "複数エージェントの並行実行と管制（Antigravity App）",
         "Orchestrator（計画は Neon 既定・Carbon／Argon も選択可、実装は Hydrogen の2モデル協調）",
@@ -2219,7 +2234,7 @@
         "https://antigravity.google/docs/plans",
         "https://antigravity.google/docs/models/"
       ],
-      "checked_date": "2026-12-14",
+      "checked_date": "2026-12-21",
       "scores": {
         "reasoning": 4,
         "writing": 2,
